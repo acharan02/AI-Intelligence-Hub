@@ -2,6 +2,8 @@
 import feedparser
 import json
 import requests
+from date_utils import normalize_date
+from web_extractor import extract_web_content
 
 # Define news sources
 sources = {
@@ -52,14 +54,39 @@ def collect_news(source_name, url):
     articles = []
 
     # Extract article information
+    articles = []
+
     for article in feed.entries[:5]:
+
+        published_date = article.get("published", "")
+
+        link = article.get("link", "")
+
+        summary = article.get("summary", "") or ""
+
+        summary_origin = (
+            "rss_summary" if summary.strip() else "missing"
+        )
+
+        # Fallback extraction for Hugging Face
+        if not summary.strip() and source_name == "Hugging Face":
+
+            print("RSS summary missing. Using web extraction...")
+
+            summary = extract_web_content(link)
+
+            summary_origin = (
+                "web_excerpt" if summary else "missing"
+            )
 
         article_data = {
             "source": source_name,
             "title": article.get("title", ""),
-            "link": article.get("link", ""),
-            "published": article.get("published", ""),
-            "summary": article.get("summary", "")
+            "link": link,
+            "published": published_date,
+            "published_utc": normalize_date(published_date),
+            "summary": summary,
+            "summary_origin": summary_origin
         }
 
         articles.append(article_data)

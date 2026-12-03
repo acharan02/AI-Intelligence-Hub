@@ -14,7 +14,13 @@ __pycache__/
 # Automatically generated data
 articles.json
 research_papers.json
+knowledge_graph.json
+cleaned_knowledge_base.json
+final_knowledge_base.json
 
 # Database files
 *.db
+*.db-journal
+*.db-wal
+*.db-shm
 *.sqlite3

@@ -1,0 +1,473 @@
+[
+    {
+        "id": "3722eb084b22380b29f733d4d9aabfb4663e1900b09ba17986beb874a0d288f0",
+        "source": "OpenAI",
+        "type": "news",
+        "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "link": "https://openai.com/business/customer-stories/intuit",
+        "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+        "summary_origin": "rss_summary",
+        "published": "Thu, 03 Dec 2026 14:00:00 GMT",
+        "published_utc": "2026-12-03T14:00:00+00:00",
+        "updated": "",
+        "updated_utc": null,
+        "authors": [],
+        "categories": []
+    },
+    {
+        "id": "ac1604b98642047bae5e94b8cdbd4a3f44326b208de72739cf4c9b0e08931500",
+        "source": "OpenAI",
+        "type": "news",
+        "title": "The demand for frontier intelligence",
+        "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+        "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+        "summary_origin": "rss_summary",
+        "published": "Wed, 02 Dec 2026 20:00:00 GMT",
+        "published_utc": "2026-12-02T20:00:00+00:00",
+        "updated": "",
+        "updated_utc": null,
+        "authors": [],
+        "categories": []
+    },
+    {
+        "id": "17df90017f3bb28dda98e707a7312fd3d02bfc27237fff5d09a225df2246d6c0",
+        "source": "OpenAI",
+        "type": "news",
+        "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+        "link": "https://openai.com/business/customer-stories/leave-a-nest",
+        "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+        "summary_origin": "rss_summary",
+        "published": "Wed, 02 Dec 2026 20:00:00 GMT",
+        "published_utc": "2026-12-02T20:00:00+00:00",
+        "updated": "",
+        "updated_utc": null,
+        "authors": [],
+        "categories": []
+    },
+    {
+        "id": "f61813e81bba04680612df024e9f687b43ef6bcdb598bf159f40c20c83a68e55",
+        "source": "OpenAI",
+        "type": "news",
+        "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+        "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+        "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+        "summary_origin": "rss_summary",
+        "published": "Wed, 02 Dec 2026 01:05:00 GMT",
+        "published_utc": "2026-12-02T01:05:00+00:00",
+        "updated": "",
+        "updated_utc": null,
+        "authors": [],
+        "categories": []
+    },
+    {
+        "id": "bcaa0ac1e9fc2e61f2ebac1a5cd8919ef9e5592c5eee9caf2e192f2a883604d3",
+        "source": "OpenAI",
+        "type": "news",
+        "title": "Joint statement on transition to post-quantum cryptography",
+        "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+        "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+        "summary_origin": "rss_summary",
+        "published": "Wed, 02 Dec 2026 08:00:00 GMT",
+        "published_utc": "2026-12-02T08:00:00+00:00",
+        "updated": "",
+        "updated_utc": null,
+        "authors": [],
+        "categories": []
+    },
+    {
+        "id": "4087ebb9765453bd7ec3d3eda7ecbb0850c7f2bb711e900d1ff10c0c968a2b86",
+        "source": "Google AI",
+        "type": "news",
+        "title": "How agents are reshaping software engineering",
+        "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+        "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+        "summary_origin": "rss_summary",
+        "published": "Mon, 30 Nov 2026 17:00:00 +0000",
+        "published_utc": "2026-11-30T17:00:00+00:00",
+        "updated": "",
+        "updated_utc": null,
+        "authors": [],
+        "categories": []
+    },
+    {
+        "id": "d07521f86c7ba13317ebb4c0bbdfa228f4c9c8e5b9bdb52bfad3412e459d9667",
+        "source": "Google AI",
+        "type": "news",
+        "title": "We're rolling out a new model training control for Search Services History.",
+        "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+        "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp\" />Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+        "summary_origin": "rss_summary",
+        "published": "Mon, 30 Nov 2026 15:00:00 +0000",
+        "published_utc": "2026-11-30T15:00:00+00:00",
+        "updated": "",
+        "updated_utc": null,
+        "authors": [],
+        "categories": []
+    },
+    {
+        "id": "2fb1a38e336354d41d01441867a4fe970d0786745efa5502e6efff8d3e2f0bca",
+        "source": "Google AI",
+        "type": "news",
+        "title": "How Gemini is changing the game for Golden State's organization and fans.",
+        "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+        "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp\" />Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
+        "summary_origin": "rss_summary",
+        "published": "Tue, 24 Nov 2026 16:00:00 +0000",
+        "published_utc": "2026-11-24T16:00:00+00:00",
+        "updated": "",
+        "updated_utc": null,
+        "authors": [],
+        "categories": []
+    },
+    {
+        "id": "292c916805ea4bbcf33751cd3894a93cacda91374d8b84732bf6ca68b55e3730",
+        "source": "Google AI",
+        "type": "news",
+        "title": "A more tailored Google Search that’s uniquely yours",
+        "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+        "summary": "Google Search bar with the text \"Personal Intelligence\" surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons",
+        "summary_origin": "rss_summary",
+        "published": "Mon, 23 Nov 2026 17:00:00 +0000",
+        "published_utc": "2026-11-23T17:00:00+00:00",
+        "updated": "",
+        "updated_utc": null,
+        "authors": [],
+        "categories": []
+    },
+    {
+        "id": "a8ec8baca87f4a42af36980babc27a61a8fcdaced2ce567ea9c076e68ab77427",
+        "source": "Google AI",
+        "type": "news",
+        "title": "Introducing Tool Retrieval in the Gemini API",
+        "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+        "summary": "Gemini spark on a space background",
+        "summary_origin": "rss_summary",
+        "published": "Thu, 19 Nov 2026 18:00:00 +0000",
+        "published_utc": "2026-11-19T18:00:00+00:00",
+        "updated": "",
+        "updated_utc": null,
+        "authors": [],
+        "categories": []
+    },
+    {
+        "id": "2cd06f25cbf04a3db55e817d1702025f30e7420bf170000a16905b785d0a2c6f",
+        "source": "Hugging Face",
+        "type": "news",
+        "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+        "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+        "summary": "Today, Tether AI Research is proud to announce VisionPsy2, the next generation of our lightweight, on-device multimodal model family. Until now, running vision-language models on edge devices meant choosing between poor quality or poor performance. Small models struggle with basic tasks and even 2B–4B parameter models overheat mobile chips, drain battery life, and introduce unacceptable multi-second response delays. VisionPsy2 solves these problems. VisionPsy2 introduces two state-of-the-art models engineered specifically for edge execution: our flagship VisionPsy2-850M and our newly compressed, ultra-compact VisionPsy2-490M . Built upon an extensively enhanced post-training and failure-analysis pipeline, coupled with principled geometric depth and vocabulary pruning, these models set a new standard for intelligence per parameter.",
+        "summary_origin": "web_excerpt",
+        "published": "Thu, 03 Dec 2026 05:01:31 GMT",
+        "published_utc": "2026-12-03T05:01:31+00:00",
+        "updated": "",
+        "updated_utc": null,
+        "authors": [],
+        "categories": []
+    },
+    {
+        "id": "77ad81e61e6b010c76de59543a38194c191714f26ae5d5e70a0fe79c0fa446ed",
+        "source": "Hugging Face",
+        "type": "news",
+        "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+        "link": "https://huggingface.co/blog/allenai/molmoweb2",
+        "summary": "Today, we’re introducing MolmoWeb 2 , a family of visual web agents that can handle long-horizon browsing tasks out of the box and give developers a starting point for building agents of their own. We’re releasing model weights and training data for three sizes, from a compact 4B model to our most capable 27B model. Developers can start with the released agents and adapt them to the websites or workflows they care about. MolmoWeb 2 works with the same pages and controls people do. You could ask it to find two Capitol Hill restaurants in Seattle on Resy with a table for four on Saturday at 7 p.m. and compare their cuisines, price ranges, and ratings. Or you could ask",
+        "summary_origin": "web_excerpt",
+        "published": "Wed, 02 Dec 2026 15:59:23 GMT",
+        "published_utc": "2026-12-02T15:59:23+00:00",
+        "updated": "",
+        "updated_utc": null,
+        "authors": [],
+        "categories": []
+    },
+    {
+        "id": "ba59afd719d32e050b34c86a1343874a92dcd3b033f8a75ff382ce7c6e6dcc60",
+        "source": "Hugging Face",
+        "type": "news",
+        "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+        "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+        "summary": "Most existing voice agent benchmarks, including the original release of EVA-Bench [1], evaluate agents in English [2][3]. Enterprise voice agents, however, frequently serve callers in many languages, where they face challenges that never arise in English. An agent may confuse a letter with a digit that shares its pronunciation, use a verb form that does not match its configured gender, or alter an English product name that a caller spells out in Hindi. An English-only evaluation never presents an agent with these situations, so it cannot measure how well the voice agent handles them. Today we are releasing a multilingual extension of EVA-Bench, EVA-Multilingual, that covers all 213 enterprise scenarios in 9 languages , English and 8 others. This article",
+        "summary_origin": "web_excerpt",
+        "published": "Wed, 02 Dec 2026 15:06:47 GMT",
+        "published_utc": "2026-12-02T15:06:47+00:00",
+        "updated": "",
+        "updated_utc": null,
+        "authors": [],
+        "categories": []
+    },
+    {
+        "id": "1b0fa4ba81f0895536151581760e8bfcd3befef53a278452f0760860a1f964b4",
+        "source": "Hugging Face",
+        "type": "news",
+        "title": "Voice Code Bench joins the Open ASR Leaderboard",
+        "link": "https://huggingface.co/blog/voice-code-bench",
+        "summary": "What happens when a voice agent gets your email or member ID wrong? Word Error Rate (WER) measures transcript similarity, treating every word as equal. However, not every word is equal. For critical entities like email addresses, commands, account identifiers, URLs, dates, file paths, dollar amounts, product codes, and measurements, downstream systems need the exact value to act on. Besimple built Voice Code Bench to measure these errors. It’s now part of the English short-form results on Hugging Face’s Open ASR Leaderboard . The benchmark contains 300 human-recorded English workplace clips with 1,482 annotated values, including command-line flags, file paths, and phone numbers. The leaderboard reports Critical Token Entity Match alongside word error rate (WER), so you can see how",
+        "summary_origin": "web_excerpt",
+        "published": "Wed, 02 Dec 2026 00:00:00 GMT",
+        "published_utc": "2026-12-02T00:00:00+00:00",
+        "updated": "",
+        "updated_utc": null,
+        "authors": [],
+        "categories": []
+    },
+    {
+        "id": "08548712eeaeae9c6e355005db6014b6ce666b93cd3e8241414c23a14ae1b915",
+        "source": "Hugging Face",
+        "type": "news",
+        "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+        "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+        "summary": "TL;DR: How much can we improve an AI agent without changing its model? We tested CUGA , our open-source agent, on the VAKRA benchmark using GPT-OSS-120B . Instead of changing the model, we improved the agent harness: how it selects tools, executes multi-step tasks, and produces answers. These improvements are reusable configuration options, not benchmark-specific fixes. CUGA now outperforms a LangGraph ReAct agent using the same model across all four VAKRA capabilities. On multihop tasks, its success rate increased from 19% to 52.8%. All improvements are open source, with VAKRA-specific integration kept in a separate adapter. An agent is a model and a harness. The harness controls what the model sees, how the agent calls tools, and how it gives",
+        "summary_origin": "web_excerpt",
+        "published": "Tue, 01 Dec 2026 15:50:26 GMT",
+        "published_utc": "2026-12-01T15:50:26+00:00",
+        "updated": "",
+        "updated_utc": null,
+        "authors": [],
+        "categories": []
+    },
+    {
+        "id": "332d131929ba12ba49132f19715ef67da1ce8a4e1fa4a99aa7dba329907bf59a",
+        "source": "arXiv",
+        "type": "research",
+        "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
+        "link": "https://arxiv.org/abs/2612.04361v1",
+        "summary": "Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, a hierarchical framework that organizes navigation and coordination around the shared object using onboard LiDAR, proprioception, and inter-robot communication. A situation-centric planner selects object waypoints from egocentric perception through privileged imitation and reinforcement learning, without requiring a prior map or route. For coordination, Kinematic-Consensus RL combines object-motion proposals and uses rigid-body kinematics to derive compatible robot commands, with learned corrections for slippage and tracking errors. A low-level controller trained for carrying executes these commands while maintaining balance and steady load support. Experiments on 2,000 simulated routes across ten multi-room layouts, together with real-world deployment on two Unitree G1 humanoids, demonstrate the effectiveness of EgoCo without external tracking.",
+        "summary_origin": "research_abstract",
+        "published": "2026-12-02T18:59:55Z",
+        "published_utc": "2026-12-02T18:59:55+00:00",
+        "updated": "2026-12-02T18:59:55Z",
+        "updated_utc": "2026-12-02T18:59:55+00:00",
+        "authors": [
+            "Qixin Xiao",
+            "Zhengjie Xu",
+            "Ye Li",
+            "Haochen Liu",
+            "Stella X. Yu"
+        ],
+        "categories": [
+            "cs.RO",
+            "cs.CV",
+            "cs.LG"
+        ]
+    },
+    {
+        "id": "98596d8e98e6a60e20a6a50c3a7c4ee45d0c54d3e398dc8238bb6b7a959d18b3",
+        "source": "arXiv",
+        "type": "research",
+        "title": "Grounded Policy Learning for Computer Use Agents",
+        "link": "https://arxiv.org/abs/2612.04357v1",
+        "summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on human demonstrations, in which nearly every action has its intended effect. The agent can therefore predict the next action from the instruction and its previous actions without reading the current screen. To address this, we introduce Grounded Policy Learning (GPL), a simple, yet effective reinforcement learning framework that rewards a CUA for actions that match the current screen rather than for actions that are merely plausible for the given task. Specifically, to prevent the agent from earning this reward without reading the screen, GPL first constructs counterfactual state pairs and then trains the agent using the pairs. Each pair keeps the instruction and previous actions the same and contrasts a screenshot and the screen description that the agent writes before acting with a realistic variant. The variant replaces either one sentence of the description with a sentence that describes the previous or next screen, or one interface element in the screenshot with a similar element from another screenshot. We also introduce a new benchmark called CUASense, whose screen sensitivity index measures how much the actions of a CUA change when only the current screenshot is edited. With only 1K AgentNet demonstrations, GPL improves the OSWorld-Verified success rate from 37.6% to 48.0% on Qwen3.5-9B and from 63.6% to 68.3% on UI-Venus-2-9B, while increasing screen sensitivity index from 54.7 to 63.0 on Qwen3.5-9B.",
+        "summary_origin": "research_abstract",
+        "published": "2026-12-02T18:59:45Z",
+        "published_utc": "2026-12-02T18:59:45+00:00",
+        "updated": "2026-12-02T18:59:45Z",
+        "updated_utc": "2026-12-02T18:59:45+00:00",
+        "authors": [
+            "Hyunseo Yang",
+            "Byungwoo Jeon",
+            "Jinheon Baek",
+            "Jinwoo Shin"
+        ],
+        "categories": [
+            "cs.AI",
+            "cs.CL",
+            "cs.CV"
+        ]
+    },
+    {
+        "id": "e1ecdcf96a16dfc7edef2c5535557d3cec10581670d3f276828222e8bccf08ad",
+        "source": "arXiv",
+        "type": "research",
+        "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+        "link": "https://arxiv.org/abs/2612.04353v1",
+        "summary": "The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipschitz estimation are either very time-consuming or overly loose. In this work, we focus on both fast and accurate Lipschitz estimation for large feedforward neural networks. We first reformulate the well-known semidefinite program (SDP) framework into an explicit recursive form, and introduce a key theoretical result, bound backpropagation: the SDP objective has upper and lower bounds that can be propagated backward along the recursive computation graph and depend only on partial variables. Leveraging this property, we decompose the original SDP into a sequence of small subproblems, each minimizing a combination of upper and lower bounds over partial variables. We prove that each subproblem is one-dimensional and convex, enabling fast solution via the secant method. Finally, we present the full FLIP algorithm and its complexity, yielding fast and tight Lipschitz estimation for large feedforward networks. Experiments on both randomly generated and trained networks show that FLIP improves speed and tightness by several orders of magnitude over prior methods, giving the tightest Lipschitz estimates for 100M-parameter networks in seconds. Our code is available at: https://github.com/hongboc616/FLIP.",
+        "summary_origin": "research_abstract",
+        "published": "2026-12-02T18:59:21Z",
+        "published_utc": "2026-12-02T18:59:21+00:00",
+        "updated": "2026-12-02T18:59:21Z",
+        "updated_utc": "2026-12-02T18:59:21+00:00",
+        "authors": [
+            "Hongbo Chen",
+            "Zihao Ren"
+        ],
+        "categories": [
+            "cs.LG",
+            "cs.AI",
+            "math.OC"
+        ]
+    },
+    {
+        "id": "80ad8b34772f2945b19e141bd26c6169d9f1c6a8371d08a83a53e3cdbbd513c7",
+        "source": "arXiv",
+        "type": "research",
+        "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+        "link": "https://arxiv.org/abs/2612.04348v1",
+        "summary": "Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditioning Architecture (DCA), a hybrid and modular neural architecture designed to refine existing forecasts through double conditioning, volumetric adjustment, and deviation control relative to an external predictive signal. The evaluation involved nine heterogeneous datasets, three temporal partitions, and a twelve-period forecasting horizon, considering three neural configurations: DNN- LSTM-DCA, TCN-Transformer-DCA, and TSMixer-TimeXer-DCA. The initial predictive signal was obtained using Overall Weighted Average (OWA) selection. Performance was assessed using Global Relative Accuracy (GRA), an indicator of agreement between cumulative forecasted and observed demand volumes, together with WAPE and sMAPE. The results showed consolidated descriptive improvements in GRA and statistically significant aggregate reductions in WAPE and sMAPE, although performance varied across demand characteristics. These findings support the potential of DCA as an extensible architecture for refining multi-horizon forecasts. Its design allows predictive signals generated by different forecasting methods to be incorporated through conditioned neural mechanisms and controlled volumetric corrections.",
+        "summary_origin": "research_abstract",
+        "published": "2026-12-02T18:59:02Z",
+        "published_utc": "2026-12-02T18:59:02+00:00",
+        "updated": "2026-12-02T18:59:02Z",
+        "updated_utc": "2026-12-02T18:59:02+00:00",
+        "authors": [
+            "Adolfo Gonzalez",
+            "Victor Parada"
+        ],
+        "categories": [
+            "cs.LG",
+            "cs.AI",
+            "cs.CE"
+        ]
+    },
+    {
+        "id": "9f4de2b7dc4601ab46dec0d79f306f2ee8362417eb57baf01b8a7860fed62582",
+        "source": "arXiv",
+        "type": "research",
+        "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+        "link": "https://arxiv.org/abs/2612.04338v1",
+        "summary": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the model often sees the right evidence but combines it wrongly. We study whether autonomous harness evolution, which has improved other reasoning-heavy tasks, can close this gap, and what it discovers when it does. In SpatialDarwin, a VLM coding agent evolves the spatial reasoning harness around a frozen policy under three conditions: prompt-alone, prompt-and-tools, and prompt + tools + code. Evolution improves held-out performance in every condition. Across independent runs, the harnesses converge on well-known multi-view procedures and evolved tools echo classical vision, including SIFT matching and optical flow. Starting from a minimal seed harness, our evolved harnesses approach the strongest expert-designed harness on MMSI-Bench (69.3% mean over three runs vs 70.6%) while using more than 12x fewer inference tokens per question. Because it reflects the structure of the problem rather than quirks of a benchmark or model, it transfers zero-shot to five unseen benchmarks and five unseen policies. Project page: [https://spatialdarwin.github.io](https://spatialdarwin.github.io)",
+        "summary_origin": "research_abstract",
+        "published": "2026-12-02T18:55:16Z",
+        "published_utc": "2026-12-02T18:55:16+00:00",
+        "updated": "2026-12-02T18:55:16Z",
+        "updated_utc": "2026-12-02T18:55:16+00:00",
+        "authors": [
+            "Shwetha Ram",
+            "Fabian Caba Heilbron",
+            "Pankaj Nathani"
+        ],
+        "categories": [
+            "cs.CV",
+            "cs.AI",
+            "cs.LG"
+        ]
+    },
+    {
+        "id": "2f7725c66056f86319f6928eb4455832e6fc4d6c86dcb9bbfa258de32517b126",
+        "source": "arXiv",
+        "type": "research",
+        "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+        "link": "https://arxiv.org/abs/2612.04336v1",
+        "summary": "Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they chain together solutions to simpler subtasks. But the boundedly rational solution to a task depends on a person's cognitive profile, the individual factors that determine what they find rewarding or cognitively effortful. This makes it hard to use bounded rationality to analyze human behavior in naturalistic tasks, as it requires computing optimal solutions under many different candidate profiles. Our method, cognition-conditioned deep inverse planning (CCDIP), addresses this by training a single hierarchical policy that takes cognitive parameters as input and yields tractable action likelihoods. By inverting this forward model, we can then recover people's subtasking strategies and cognitive profiles from their behavior. In simulation, CCDIP recovers parameters of agents with known profiles. On a new dataset of participants performing a driving task (N = 39, ~345,000 timesteps), CCDIP shows that attentional factors are needed to explain behavior and reveals stable individual differences in cognitive parameters. CCDIP thus offers a route to theory-driven, interpretable cognitive modeling in naturalistic tasks where traditional approaches do not scale.",
+        "summary_origin": "research_abstract",
+        "published": "2026-12-02T18:54:53Z",
+        "published_utc": "2026-12-02T18:54:53+00:00",
+        "updated": "2026-12-02T18:54:53Z",
+        "updated_utc": "2026-12-02T18:54:53+00:00",
+        "authors": [
+            "Sounak Banerjee",
+            "Deepak Edakkattil Gopinath",
+            "Bonnie Yang",
+            "Emily Sumner",
+            "Guy Rosman",
+            "Eugene Vinitsky",
+            "Mark K Ho"
+        ],
+        "categories": [
+            "cs.AI",
+            "cs.HC"
+        ]
+    },
+    {
+        "id": "d6532af8bebcd5d7aa8394bc37de6135226b3c8f0000249e62569626d26a3247",
+        "source": "arXiv",
+        "type": "research",
+        "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
+        "link": "https://arxiv.org/abs/2612.04328v1",
+        "summary": "Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial image, its 3D pointmap, and a sequence of intended human or robot motions, we predict how points in the scene will move. We present AfterMath, which repurposes a pretrained video diffusion backbone to forecast these trajectories in a single forward pass, without iterative denoising. On a single RTX PRO 6000 Blackwell, AfterMath forecasts 21 future frames in one second, with peak GPU memory usage of 8.7 GB. We represent actions through the 3D surface geometry of human hands and robot arms, providing a common geometric input across embodiments. To predict the motion of objects over time, we jointly predict point displacement, velocity, and acceleration, with motion-aware supervision and consistency constraints among these predictions. We evaluate this formulation on human interaction videos and demonstrations from five robot embodiments. On out-of-distribution human evaluations, AfterMath improves dynamics quality (DQS) by 53.3% over state-of-the-art methods. It also reaches comparable dynamics quality with 4.6x fewer training epochs on the human benchmark. Finally, we translate human gestures performed without an object into predicted object trajectories that guide robot execution across five real-world manipulation tasks.",
+        "summary_origin": "research_abstract",
+        "published": "2026-12-02T18:50:23Z",
+        "published_utc": "2026-12-02T18:50:23+00:00",
+        "updated": "2026-12-02T18:50:23Z",
+        "updated_utc": "2026-12-02T18:50:23+00:00",
+        "authors": [
+            "Suyu Ye",
+            "Yash Jangir",
+            "Tianmin Shu",
+            "Homanga Bharadhwaj"
+        ],
+        "categories": [
+            "cs.CV",
+            "cs.AI",
+            "cs.RO"
+        ]
+    },
+    {
+        "id": "640f92cd6307124d4b5d6febc5a8044d0842404d672e6420453ede6841ede1c5",
+        "source": "arXiv",
+        "type": "research",
+        "title": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
+        "link": "https://arxiv.org/abs/2612.04327v1",
+        "summary": "Recent works have developed control barrier function (CBF) based methods for enforcing safety and temporal constraints in robotic systems. However, synthesizing feedback controllers for nonlinear systems under metric temporal logic specifications remains challenging, due to the stringent timing requirements in metric temporal logic. The problem is especially difficult when both the controller and the certificate for satisfying the formula must be learned from data. In this paper, we propose an Actor-Critic Neural Control Barrier Function (AC-CBF) framework for jointly learning feedback policies and neural CBF certificates that satisfy a subclass of metric temporal logic tasks. We focus on specifications involving the bounded Until operator, where state constraints must be maintained until performance conditions are achieved before a prescribed deadlines, for example, the system must stay in region A during time until region B is reached within a specific time frame. By leveraging the recursive property of the Until operator, we propose a new learning algorithm for a neural barrier critic using a Bellman-style target induced by the logical semantics of the specification. The actor is then optimized to satisfy a discrete-time control barrier condition through the learned critic. We then extend the learning framework to disjunction of metric temporal logic formulas with bounded until operators. Simulation results on holonomic and non-holonomic robotic navigation tasks show that the learned policies satisfy time-constrained goal-reaching objectives while avoiding obstacles. We further visualize the learned barrier functions to illustrate the time-dependent reachability structure captured by the critic.",
+        "summary_origin": "research_abstract",
+        "published": "2026-12-02T18:49:55Z",
+        "published_utc": "2026-12-02T18:49:55+00:00",
+        "updated": "2026-12-02T18:49:55Z",
+        "updated_utc": "2026-12-02T18:49:55+00:00",
+        "authors": [
+            "Shubham Sanjeev Kolhe",
+            "Jie Fu"
+        ],
+        "categories": [
+            "cs.RO",
+            "cs.AI"
+        ]
+    },
+    {
+        "id": "5c65feb34c244f362a2e5f572d6ca266d7c9f0ec3e016f83bf9ddb2ba5ef9895",
+        "source": "arXiv",
+        "type": "research",
+        "title": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching",
+        "link": "https://arxiv.org/abs/2612.04324v1",
+        "summary": "Image-text matching compares two representations tacitly assumed to describe the same content at comparable granularity. They usually do not: a caption names a handful of concepts while its image affords many more, or the reverse. We formalise this as semantic coverage imbalance and make it measurable. Our Coverage-Balance Estimator projects both modalities onto one shared dictionary of dynamic semantic atoms and combines a mass gap with a content gap. We instantiate the balance estimator using a lever-inspired formulation in which own-side salience supplies the arm and cross-modal support supplies the force, yielding a statistic that is provably symmetric, approximately scale-invariant, exactly invariant to token duplication, and equal to one only when the two coverage profiles coincide, a property that scalar capacity gaps lack. We then close the loop: a bounded guarded controller supplements the deficient modality from a train-only evidence bank, with proofs of finite termination, monotone descent, coverage-cap feasibility, mass conservation and candidate independence, so supplementation remains candidate-independent and preserves single-pass encoding. Blind human annotation validates the estimator (three-way macro-F1 0.72 vs 0.61 for the strongest learned alternative). CLoSS improves rSum by 6.2/6.1/8.7 on Flickr30K/MSCOCO-1K/MSCOCO-5K over a re-trained matched D2S-VSE baseline, consistent across all five seeds, adds 3.7 points on SugarCrepe, and by design leaves balanced pairs untouched.",
+        "summary_origin": "research_abstract",
+        "published": "2026-12-02T18:48:04Z",
+        "published_utc": "2026-12-02T18:48:04+00:00",
+        "updated": "2026-12-02T18:48:04Z",
+        "updated_utc": "2026-12-02T18:48:04+00:00",
+        "authors": [
+            "Guangyuan Dong",
+            "Xuanbo Su",
+            "Yufei Luo",
+            "Haodong Jing",
+            "Jiaye Lin",
+            "Yuchao Hou",
+            "Rongchao Zhang",
+            "Jiaxin Liu",
+            "Jiayu Fang",
+            "Yangchen Zeng",
+            "Xiaojian Lin",
+            "Shuang Chen",
+            "Zhen Tian",
+            "Jiachen Luo"
+        ],
+        "categories": [
+            "cs.MM",
+            "cs.AI",
+            "cs.IR"
+        ]
+    },
+    {
+        "id": "ede3969bfcba1c351c211e04b072146d8aa87190d8b8cf460556b173f17e0deb",
+        "source": "arXiv",
+        "type": "research",
+        "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+        "link": "https://arxiv.org/abs/2612.04323v1",
+        "summary": "Why do some model traits become more common during RL training, and which training pressures drive these changes? Identifying the training pressures that make misaligned traits more common is crucial to develop principled interventions that address the root cause. We introduce Trait Selection Decomposition (TSD), a formal framework that describes these training pressures quantitatively. Quantitative measurements offer common ground for comparing and testing the qualitative arguments that currently dominate the discussion on how trait rates change. We empirically verify TSD across RL pipelines and models up to $\\sim$50B parameters, finding it successfully describes measured changes in trait rates. Based on TSD, we predict that increasing RL diversity at fixed compute strengthens the training pressure toward strategies that transfer well across environments, such as reward-seeking, even though the reinforcement within each environment stays the same. TSD holds the potential to serve as a foundation for a principled understanding of RL dynamics that predicts how trait rates change during RL training. However, much work remains to be done: beyond the RL diversity scaling trend, TSD has not resulted in non-trivial discoveries or insights into how RL shapes trait rates. To make ambitious progress on RL dynamics, we invite researchers from a wide range of backgrounds to contribute, both by developing TSD and by exploring other approaches.",
+        "summary_origin": "research_abstract",
+        "published": "2026-12-02T18:48:01Z",
+        "published_utc": "2026-12-02T18:48:01+00:00",
+        "updated": "2026-12-02T18:48:01Z",
+        "updated_utc": "2026-12-02T18:48:01+00:00",
+        "authors": [
+            "Teun van der Weij",
+            "Paul M. Schindler",
+            "Joschka Braun",
+            "Gabriel Wu",
+            "Richard Qi",
+            "Buck Shlegeris",
+            "Alexander Meinke"
+        ],
+        "categories": [
+            "cs.LG"
+        ]
+    }
+]
