@@ -90,27 +90,49 @@ python data_reader.py
 ```
 
 ## Development Roadmap
+### Phase 1 — Data Ingestion and Preprocessing
 
-- [x] Project environment setup
-- [x] RSS feed integration
-- [x] Structured data extraction
-- [x] JSON serialization and deserialization
-- [x] Multiple news source integration
-- [x] Exception handling and fault tolerance
-- [ ] Research paper collection using arXiv API
-- [ ] Data cleaning and preprocessing
-- [ ] Publication date normalization
-- [ ] Duplicate detection
-- [ ] SQLite database integration
-- [ ] Text chunking and embedding generation
-- [ ] Vector database integration
+- [x] RSS news collection
+- [x] Research paper collection
+- [x] Web scraping and fallback extraction
+- [x] Date normalization
+- [x] Unified document schema
+- [x] Data cleaning and validation
+- [x] Duplicate detection
+- [x] SQLite database integration
+- [x] UPSERT operations
+- [x] Database retrieval and indexing
+- [x] End-to-end ETL pipeline
+
+### Phase 2 — Embeddings and Semantic Search
+
+- [ ] Text chunking
+- [ ] Tokenization
+- [ ] Embedding models
+- [ ] Vector representations
+- [ ] Cosine similarity
+- [ ] ChromaDB integration
 - [ ] Semantic search
-- [ ] LLM integration
-- [ ] Retrieval-Augmented Generation (RAG)
-- [ ] Automated news collection
+- [ ] Incremental embedding generation
+
+### Phase 3 — Generative AI and RAG
+
+- [ ] LLM API integration
+- [ ] RAG implementation from scratch
+- [ ] Prompt engineering
+- [ ] LangChain integration
+- [ ] Context retrieval
+- [ ] Source citations
+- [ ] RAG evaluation
+
+### Phase 4 — Application Development and Deployment
+
+- [ ] Automated data collection scheduling
 - [ ] FastAPI backend
 - [ ] Streamlit dashboard
-- [ ] Testing and Docker deployment
+- [ ] Logging and monitoring
+- [ ] Docker containerization
+- [ ] Application deployment
 
 ## Project Status
 
