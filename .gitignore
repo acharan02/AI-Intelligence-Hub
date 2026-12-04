@@ -24,3 +24,17 @@ final_knowledge_base.json
 *.db-wal
 *.db-shm
 *.sqlite3
+
+# Phase 2 - Generated vector database
+chroma_db/
+
+# Local model cache (if stored in project)
+.cache/
+model_cache/
+
+# Generated embeddings
+embeddings.npy
+embeddings.json
+
+# Testing cache
+.pytest_cache/

@@ -106,14 +106,18 @@ python data_reader.py
 
 ### Phase 2 — Embeddings and Semantic Search
 
-- [ ] Text chunking
-- [ ] Tokenization
-- [ ] Embedding models
-- [ ] Vector representations
-- [ ] Cosine similarity
-- [ ] ChromaDB integration
-- [ ] Semantic search
+- [x] Text chunking
+- [x] Tokenization
+- [x] Embedding model integration
+- [x] Vector representations
+- [x] Cosine similarity
+- [x] Semantic search from scratch
+- [x] ChromaDB persistent vector storage
+- [ ] ChromaDB similarity search and final validation
+- [ ] Metadata-based semantic retrieval
 - [ ] Incremental embedding generation
+- [ ] Retrieval quality evaluation
+- [ ] End-to-end pipeline integration
 
 ### Phase 3 — Generative AI and RAG
 
