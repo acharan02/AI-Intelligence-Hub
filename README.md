@@ -15,6 +15,24 @@ Version: v1.0.0
 
 Core application development completed.
 
+
+## Application Screenshots
+
+### Interactive Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### RAG-Based Question Answering
+
+![AI Response](screenshots/rag-response.png)
+
+
+### FastAPI Documentation
+
+![FastAPI](screenshots/fastapi-docs.png)
+
+
+
 ## Features
 
 ### Data Engineering
