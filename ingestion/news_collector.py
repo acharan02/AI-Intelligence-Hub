@@ -3,7 +3,7 @@ import feedparser
 import json
 import requests
 from date_utils import normalize_date
-from web_extractor import extract_web_content
+from ingestion.web_extractor import extract_web_content
 
 # Define news sources
 sources = {
