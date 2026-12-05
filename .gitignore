@@ -38,3 +38,23 @@ embeddings.json
 
 # Testing cache
 .pytest_cache/
+
+.env
+.env.*
+!.env.example
+
+chroma_db/
+model_cache/
+.cache/
+
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+*.db
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm

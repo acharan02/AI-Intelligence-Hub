@@ -1,13 +1,17 @@
 
 import sqlite3
 import json
+import os
 
 from datetime import datetime, timezone, timedelta
 from data_processor import load_json
 
 
 # Database configuration
-DB_NAME = "ai_intelligence_hub.db"
+DB_NAME = os.getenv(
+    "SQLITE_DB_PATH",
+    "ai_intelligence_hub.db"
+)
 
 
 # Establish database connection

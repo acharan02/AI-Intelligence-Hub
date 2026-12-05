@@ -130,12 +130,19 @@ if __name__ == "__main__":
     try:
 
         if Path.cwd().resolve() != PROJECT_DIR:
-
             raise RuntimeError(
                 "Run pipeline.py from the project directory."
             )
 
+        # Phase 1: Data ingestion
         run_pipeline()
+
+        # Phase 2: Incremental vector indexing
+        from incremental_indexer import incremental_index
+
+        incremental_index()
+
+        print("\nKNOWLEDGE BASE UPDATED SUCCESSFULLY")
 
     except Exception as error:
 

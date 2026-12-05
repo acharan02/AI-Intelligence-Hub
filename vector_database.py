@@ -1,8 +1,12 @@
+import hashlib
+import os
 
+from embedding_generator import prepare_embedding_text
 import chromadb
 import numpy as np
 
 from pathlib import Path
+from datetime import datetime
 
 from database import get_documents
 from text_chunker import build_chunks
@@ -20,7 +24,12 @@ from embedding_generator import (
 
 PROJECT_DIR = Path(__file__).resolve().parent
 
-CHROMA_PATH = PROJECT_DIR / "chroma_db"
+CHROMA_PATH = Path(
+    os.getenv(
+        "CHROMA_PATH",
+        str(PROJECT_DIR / "chroma_db")
+    )
+)
 
 COLLECTION_NAME = "ai_intelligence_minilm_v1"
 
@@ -68,6 +77,35 @@ def get_or_create_vector_collection(client):
 
     return collection
 
+def convert_to_timestamp(date_string):
+
+    if not date_string:
+        return -1
+
+    try:
+
+        date_object = datetime.fromisoformat(
+            date_string
+        )
+
+        if date_object.tzinfo is None:
+            return -1
+
+        return int(date_object.timestamp())
+
+    except (ValueError, TypeError, OverflowError, OSError):
+
+        return -1
+
+def generate_content_hash(chunk):
+
+    text = prepare_embedding_text(chunk)
+
+    hash_input = f"{MODEL_NAME}|normalized-v1|{text}"
+
+    return hashlib.sha256(
+        hash_input.encode("utf-8")
+    ).hexdigest()
 
 # ==========================================
 # PREPARE CHUNK METADATA
@@ -82,12 +120,18 @@ def prepare_metadata(chunk):
         "source": chunk["source"],
         "type": chunk["type"],
         "link": chunk["link"],
+
         "published_utc": chunk["published_utc"] or "",
+
+        "published_timestamp": convert_to_timestamp(
+            chunk["published_utc"]
+        ),
+
         "summary_origin": chunk["summary_origin"],
-        "word_count": chunk["word_count"]
+        "word_count": chunk["word_count"],
+
+        "content_hash": generate_content_hash(chunk)
     }
-
-
 # ==========================================
 # INSERT OR UPDATE EMBEDDINGS
 # ==========================================
